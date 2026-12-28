@@ -1,0 +1,13 @@
+# MedCertGen
+
+> Demo tool for doctors to generate medical certificates with a unique certificate ID and a QR code verification link.
+
+For doctors who issue medical certificates.
+It captures patient and consultation details, pre-fills doctor and clinic details from a saved profile, and generates a certificate with a 6-digit ID and QR code.
+This is a demo, not a medical device, and it does not provide diagnosis.
+
+## Pages
+- [MedCertGen](https://medcertgen.visibleclinic.com/): The certificate generator
+
+## Related
+- [Visible Clinic](https://visibleclinic.com): Host site for the clinic web apps
